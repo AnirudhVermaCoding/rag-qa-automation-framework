@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-qa-automation-framework"
+version = "0.1.0"
+description = "Reproducible quality gates for a source-grounded RAG application"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9", "httpx>=0.27,<1", "pytest-playwright>=0.6,<1", "deepeval>=2.0,<4"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_qa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["ui: browser end-to-end tests", "deepeval: DeepEval integration tests"]
+addopts = "-ra"
+

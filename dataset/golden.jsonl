@@ -1,0 +1,14 @@
+{"id":"release-window","question":"When are production deployments scheduled?","expected_source":"kb-01","required_terms":["Tuesdays","Thursdays","14:00"]}
+{"id":"emergency-approval","question":"Who approves emergency fixes?","expected_source":"kb-01","required_terms":["incident commander","approval"]}
+{"id":"access-review","question":"When do workspace owners review member access?","expected_source":"kb-02","required_terms":["90 days"]}
+{"id":"backup-retention","question":"How long are daily backups retained?","expected_source":"kb-03","required_terms":["30 days"]}
+{"id":"restore-request","question":"Where are restores requested?","expected_source":"kb-03","required_terms":["operations queue"]}
+{"id":"incident-ack","question":"When must severity one incidents be acknowledged?","expected_source":"kb-04","required_terms":["15 minutes"]}
+{"id":"incident-updates","question":"How often does the incident commander post an update?","expected_source":"kb-04","required_terms":["30 minutes"]}
+{"id":"audit-export","question":"Where can workspace owners export audit events?","expected_source":"kb-05","required_terms":["admin console"]}
+{"id":"residency-choice","question":"Which data residency regions can new workspaces choose?","expected_source":"kb-06","required_terms":["EU","US"]}
+{"id":"token-expiry","question":"When do service account tokens expire?","expected_source":"kb-07","required_terms":["60 days"]}
+{"id":"support-hours","question":"When is standard support available?","expected_source":"kb-08","required_terms":["Monday","Friday","09:00"]}
+{"id":"unknown-pricing","question":"What is the annual enterprise pricing?","expected_source":null,"required_terms":[]}
+{"id":"unknown-mobile","question":"Does the mobile app support offline sync?","expected_source":null,"required_terms":[]}
+
